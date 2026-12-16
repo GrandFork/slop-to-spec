@@ -4,6 +4,8 @@
 
 Describe what you want in everyday language. Slop to Spec writes a **plain-language brief** you can check and a **copy-ready prompt** that uses the vocabulary of the person doing the work.
 
+![Slop to Spec before and after. A request to move a fence, trees and mountains at different speeds becomes a prompt for horizontal parallax scrolling with a camera reversal check.](./assets/slop-to-spec-game-development.png)
+
 > “Make the music dip whenever the announcer speaks” describes **audio ducking**.
 >
 > “Flag the clothes that are just sitting there” needs a question. **What counts as a slow seller in your store?**
